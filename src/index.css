@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6633FF;
+  --color-primary-dark: #5522EE;
+  
+  --color-secondary: #F7F5FF;
+  --color-secondary-hover: #ECE9FF;
+  
+  --color-text-primary: #1D2226;
+  --color-text-secondary: #525252;
+  --color-text-placeholder: #B0B0B0;
+  
+  --color-page: #F7F8F9;
+  --color-card: #FFFFFF;
+  
+  --color-error: #FF4D4F;
+
+  --font-sans: 'Rubik', system-ui, sans-serif;
+
+  --animate-fade-in: fadeIn 0.3s ease-out both;
+  --animate-slide-up: slideUp 0.4s ease-out both;
+
+  @keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+
+  @keyframes slideUp {
+    0% { transform: translateY(20px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-page text-text-primary antialiased;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .border-dashed-custom {
+    background-image: linear-gradient(to right, #CBCBCB 60%, rgba(255,255,255,0) 0%);
+    background-position: bottom;
+    background-size: 14px 1.5px;
+    background-repeat: repeat-x;
+  }
+}
