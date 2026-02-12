@@ -4,8 +4,8 @@ This project is a React implementation for the PopX frontend interview assignmen
 
 ## 🔗 Project Links
 
-- **Hosted Demo**: [Replace with Vercel/Netlify URL]
-- **GitHub Repository**: [Replace with GitHub Repository URL]
+- **Hosted Demo**: [Live Demo](https://pop-x-ram.vercel.app/)
+- **GitHub Repository**: https://github.com/RamNikhil4/popX
 - **Design Reference**: [Adobe XD Design Link](https://xd.adobe.com/view/b68eea25-003d-4a5d-8fdd-d463eeb20b32-e3dd)
 
 ## 📱 Features
